@@ -1,32 +1,42 @@
 # 🔧 Repository Management Instructions
 
-Most of the time, the manager of this repository won’t need to take any action—everything should run automatically. However, occasionally a manual adjustment might be necessary, or the manager role may need to be handed over. This page outlines how to perform those tasks.
+Most of the time, the manager of this repository won't need to take any action—everything should run automatically. However, occasionally a manual adjustment might be necessary, or the manager role may need to be handed over. This page outlines how to perform those tasks.
+
+---
 
 ## ➕ Adding a New Member
 
 When a new person is added to the spreadsheet:
-1. Make sure the order number is incremented correctly.
-2. Verify the “Added on” date is accurate.
-3. Adjust the “Phase Offset” cell for the new entry using trial and error until the schedule on the `Schedule` sheet starts correctly from the upcoming week with the expected (previously decided) next moderator.
+
+1. Make sure the **order number** is incremented correctly.
+2. Verify the **"Added on"** date is accurate.
+3. Adjust the **"Phase Offset"** cell for the new entry using trial and error until the schedule on the `Schedule` sheet correctly with the expected (previously decided) next moderator.
+
+---
 
 ## ➖ Removing a Member
 
 Members can be removed upon request or if they fail to select a paper for two of their scheduled turns. To remove someone:
-1. In the `Schedule` sheet, copy all rows up to the current week (`⌃ + C` or `⌘ + C`), then paste them in place as “Values only” (`⌃ + ⇧ + V` or `⌘ + ⇧ + V`). This locks the entries by removing formula-based content.
-2. Delete the member’s row from the `List` sheet.
-3. Adjust the order column to remove the gap.
-4. Update the "Phase Offset" in the final entry to ensure the schedule begins correctly from the next week with the expected (previously decided) next moderator.
 
-## 🔁 Re-enabling the “Send Emails” Workflow
+1. In the `Schedule` sheet, copy all rows **up to the current week** (`⌃` + `C` or `⌘` + `C`), then paste them **in place as "Values only"** (`⌃` + `⇧` + `V` or `⌘` + `⇧` + `V`). This locks the entries by removing formula-based content.
+2. Delete the member's row from the `List` sheet.
+3. Adjust the **order column** to remove the gap.
+4. Update the **Phase Offset** in the final entry to ensure the schedule begins correctly from the next week with the expected (previously decided) next moderator.
 
-GitHub may automatically disable scheduled (cron) actions on public repositories after prolonged inactivity. This includes the “Send Emails” workflow.
+---
+
+## 🔁 Re-enabling the "Send Emails" Workflow
+
+GitHub may automatically disable scheduled (`cron`) actions on public repositories after prolonged inactivity. This includes the **"Send Emails"** workflow.
 
 To re-enable:
-1. Visit the [“Send Emails” workflow page](https://github.com/GAStudentPostdocs/SPJC/actions/workflows/sendEmail.yml).
-2. Look for the “Enable workflow” button—click it. If it’s not visible, click the three-dot menu (⋯) in the top-right corner and select “Enable workflow”.
 
-ℹ️ GitHub sends a notification to the repository owner when this happens. Be sure to monitor your GitHub notifications.
+1. Visit the ["Send Emails" workflow page](https://github.com/GAStudentPostdocs/SPJC/actions/workflows/sendEmail.yml).
+2. Look for the **"Enable workflow"** button—click it. If it’s not visible, click the three-dot menu (⋯) in the top-right corner and select **"Enable workflow"**.
 
+> ℹ️ GitHub sends a notification to the repository owner when this happens. Be sure to monitor your GitHub notifications.
+
+---
 ## 🧪 Manually Running or Testing the Workflow
 
 To manually run or test the “Send Emails” workflow:
@@ -34,55 +44,74 @@ To manually run or test the “Send Emails” workflow:
 2. Click “Run workflow”.
 3. A checkbox will appear to mark the run as a test. If selected, emails will not be sent to the full list, only a test email will be sent to the mailer itsef.
 
-## Required secrets to run "Send emails" workflow
+## 🔐 Required Secrets for the “Send Emails” Workflow
 
-"Send emails" workflow requires following [secrets](https://github.com/GAStudentPostdocs/SPJC/settings/secrets/actions) to work:
+This workflow requires the following [GitHub Actions secrets](https://github.com/GAStudentPostdocs/SPJC/settings/secrets/actions):
 
-- `GSHEET_ID`: Spreadsheet ID of the SPJC roster. This is the string between `/d/` and `/edit?` in the url of the spreadsheet. This will not change unless you change the spreadsheet for some reason.
-- `GSHEET_CLIENT_EMAIL`: The email of the service account that has permission to access the Google Spreadsheet. Again this will not change unless you change the spreadsheet itself. See below on how to setup.
-- `GSHEET_PRIVATE_KEY`: The private key of the service account that has permission to access the Google Spreadsheet. Again this will not change unless you change the spreadsheet itself. See below on how to setup.
-- `MAIL_USERNAME`: This is simply the SPJC mailer gmail address. This most probably would never change.
-- `MAIL_PASSWORD`: If you create a new action or move the repository, this might need to be updated. In this case, follow instructions on [how to create app password here](https://support.google.com/accounts/answer/185833?sjid=8466789168369473379-NC&authuser=1).
+| Secret Name          | Description |
+|----------------------|-------------|
+| `GSHEET_ID`          | The spreadsheet ID—found between `/d/` and `/edit?` in the spreadsheet URL. |
+| `GSHEET_CLIENT_EMAIL`| Email address of the service account with access to the spreadsheet. |
+| `GSHEET_PRIVATE_KEY` | Private key of the service account. |
+| `MAIL_USERNAME`      | Gmail address used to send SPJC emails. |
+| `MAIL_PASSWORD`      | App-specific password for the Gmail account. [Instructions to generate it](https://support.google.com/accounts/answer/185833?sjid=8466789168369473379-NC&authuser=1). |
 
-### Setup of Credentials
+> 🔐 These secrets rarely need to be updated unless you change the spreadsheet or mail account.
 
-#### Step 1: Setting Up Google Service Account
+### 🛠️ Setting Up Credentials
 
-1. Login to [Google API Console](https://console.cloud.google.com/) using your SPJC Google account.
-2. Navigate to the "Library" section and enable the Google Sheets API.
-3. Go to the "Credentials" section, click on the "Create Credentials" drop-down button and select "Service Account".
-4. Once the service account is created, a JSON file with the service account's credentials will be automatically generated. Download this file; you will need the `client_email` and `private_key`.
-5. `client_email` actually reads like an email address, just very long and automatically generated.
-6. `private_key` would look like an rsa key that starts with `-----BEGIN PRIVATE KEY-----\n` and ends in `\n-----END PRIVATE KEY-----\n`.
+#### 1. Create a Google Service Account
 
-#### Step 2: Sharing the Spreadsheet
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/) using the SPJC Google account.
+2. Enable the **Google Sheets API** in the **Library** section.
+3. In the **Credentials** section, click **Create Credentials → Service Account**.
+4. Download the generated JSON file containing the service account credentials.
+5. Extract:
+   - `client_email` (long, auto-generated email address)
+   - `private_key` (RSA key that begins with `-----BEGIN PRIVATE KEY-----\n`)
 
-1. Open the Google Spreadsheet you want to use with this action and click on the "Share" button.
-2. Add the `client_email` to the sharing settings with read permissions.
+#### 2. Share the Spreadsheet with the Service Account
 
-#### Step 3: Setting Up the GitHub Action
+1. Open the spreadsheet and click **"Share"**.
+2. Add the `client_email` from the JSON file with **read access**.
 
-1. Navigate to the ["Secrets" section](https://github.com/GAStudentPostdocs/SPJC/settings/secrets/actions) in the repository settings and create new secrets for `GSHEET_CLIENT_EMAIL` storing `client_email` and `GSHEET_PRIVATE_KEY` storing `private_key`.
+#### 3. Add the Secrets to GitHub
 
-## Transferring management
+1. Go to the [GitHub Actions secrets page](https://github.com/GAStudentPostdocs/SPJC/settings/secrets/actions).
+2. Add secrets for:
+   - `GSHEET_CLIENT_EMAIL`
+   - `GSHEET_PRIVATE_KEY`
+   - `GSHEET_ID`
+   - `MAIL_USERNAME`
+   - `MAIL_PASSWORD`
 
-### 1. SPJC Mailer access
+---
+## 🔄 Transferring Management
 
-Hand-off the login credentials of the google mail account. Never share these credentials publicly.
+If the manager of this repository changes, complete the following:
 
-### 2. Give the new manager admin rights to this repo
+### 1. Grant Access to SPJC Mailer Account
 
-1. Go to the repository [page>Settings>Collaborators and teams](https://github.com/GAStudentPostdocs/SPJC/settings/access).
-2. Click “Add people”
-Click the Add people button on the right side.
-3. Enter the user’s GitHub username
-Type the GitHub username of the person you want to invite.
-4. Set their permission level
-Choose Admin from the drop-down menu. This gives them full control over the repository.
-5. Send the invitation
-Click the Send invitation button.
+Securely hand over the Gmail login credentials. **Never share credentials publicly.**
 
-### 3. Edit the wiki
-Edit the [wiki home page here](https://github.com/GAStudentPostdocs/SPJC/wiki#to-get-added) to show the new manager's email address so that people can reach out to them to get added to the list.
+---
 
-### 4. Make them read this page
+### 2. Grant Admin Access on GitHub
+
+1. Visit [Settings > Collaborators and teams](https://github.com/GAStudentPostdocs/SPJC/settings/access).
+2. Click **"Add people"**.
+3. Enter the new manager’s GitHub username.
+4. Set their role to **Admin**.
+5. Click **"Send invitation"**.
+
+---
+
+### 3. Update the Wiki Contact Info
+
+Edit the [wiki home page](https://github.com/GAStudentPostdocs/SPJC/wiki#to-get-added) to update the manager's email address so people know whom to contact to get added to the list.
+
+---
+
+### 4. Share This Documentation
+
+Ensure the new manager reads this wiki page fully to understand how to manage the system.
