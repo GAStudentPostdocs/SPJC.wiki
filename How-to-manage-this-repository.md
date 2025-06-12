@@ -1,17 +1,21 @@
-Mostly the manager of this repository would not need to do anything and everything should work automatically. Sometimes, a little tweak might be required or if the manager needs to handover the task of managing, that might need to be performed. Here are some details on how to do this.
+# 🔧 Repository Management Instructions
 
-## Addition of new member
+Most of the time, the manager of this repository won’t need to take any action—everything should run automatically. However, occasionally a manual adjustment might be necessary, or the manager role may need to be handed over. This page outlines how to perform those tasks.
 
-When a new person is added to the spreadsheet, ensure that order number has been incremented, the "Added on" date is correct and then play around and use trial-and-error on the "Phase offsets" cell for the new entry until the order on the `Schedule` sheet correctly starts from the next week onward i.e. no repetitions and no skips.
+## ➕ Adding a New Member
 
-## Removal of a member
+When a new person is added to the spreadsheet:
+1. Make sure the order number is incremented correctly.
+2. Verify the “Added on” date is accurate.
+3. Adjust the “Phase Offset” cell for the new entry using trial and error until the schedule on the `Schedule` sheet starts correctly from the upcoming week with the expected (previously decided) next moderator.
 
-Sometimes people request to be removed from the list or they would be bumped if they do not pickup a paper on 2 of their turns. To remove someone, do the following:
+## ➖ Removing a Member
 
-1. Copy all rows in the `Schedule` sheet upto the present week (`⌃` + `C` or `⌘` + `C`) and paste them in-place as special case "Values only" (`⌃` + `⇧` + `V` or `⌘` + `⇧` + `V`). This should make these entries rigid removing the function inputs.
-2. Now delete the row of the member to be removed in the `List` sheet.
-3. Correct the order column to remove the skipped number.
-4. Correct the "Phase Offset" in the last entry to bring back the order on the `Schedule` sheet to correctly start from the next week onward i.e. no repetitions and no skips.
+Members can be removed upon request or if they fail to select a paper for two of their scheduled turns. To remove someone:
+1. In the `Schedule` sheet, copy all rows up to the current week (`⌃ + C` or `⌘ + C`), then paste them in place as “Values only” (`⌃ + ⇧ + V` or `⌘ + ⇧ + V`). This locks the entries by removing formula-based content.
+2. Delete the member’s row from the `List` sheet.
+3. Adjust the order column to remove the gap.
+4. Update the "Phase Offset" in the final entry to ensure the schedule begins correctly from the next week with the expected (previously decided) next moderator.
 
 ## Re-enable "Send emails" workflow
 
