@@ -17,15 +17,22 @@ Members can be removed upon request or if they fail to select a paper for two of
 3. Adjust the order column to remove the gap.
 4. Update the "Phase Offset" in the final entry to ensure the schedule begins correctly from the next week with the expected (previously decided) next moderator.
 
-## Re-enable "Send emails" workflow
+## 🔁 Re-enabling the “Send Emails” Workflow
 
-Sometimes, after long inactivity in the repo, GitHub will automatically disable `cron` scheduled actions on public repositories such as the "Send emails" action we use here to send email every week. To fix this, simply go to [Actions and select "Send emails" workflow](https://github.com/GAStudentPostdocs/SPJC/actions/workflows/sendEmail.yml) and then you might see button called "Enable workflow" that you can click or click on the three dots on the top right and select "Enable workflow".
+GitHub may automatically disable scheduled (cron) actions on public repositories after prolonged inactivity. This includes the “Send Emails” workflow.
 
-GitHub normally sends a notification to the owner of this repo whenever it disables workflows like this. So the owner of this repo should be on the lookout for such notifications that can come every few months.
+To re-enable:
+1. Visit the [“Send Emails” workflow page](https://github.com/GAStudentPostdocs/SPJC/actions/workflows/sendEmail.yml).
+2. Look for the “Enable workflow” button—click it. If it’s not visible, click the three-dot menu (⋯) in the top-right corner and select “Enable workflow”.
 
-## Manually running the "Send Emails" workflow or testing it
+ℹ️ GitHub sends a notification to the repository owner when this happens. Be sure to monitor your GitHub notifications.
 
-The manager can got to [Actions and select "Send emails" workflow](https://github.com/GAStudentPostdocs/SPJC/actions/workflows/sendEmail.yml) and click on "Run workflow" button. A checkbox will appear asking if you want this to be a test. Click on the check box if you are just testing and it would avoid sending emails to everyone on the list and will just send the email to itself.
+## 🧪 Manually Running or Testing the Workflow
+
+To manually run or test the “Send Emails” workflow:
+1. Go to the [workflow page](https://github.com/GAStudentPostdocs/SPJC/actions/workflows/sendEmail.yml).
+2. Click “Run workflow”.
+3. A checkbox will appear to mark the run as a test. If selected, emails will not be sent to the full list, only a test email will be sent to the mailer itsef.
 
 ## Required secrets to run "Send emails" workflow
 
