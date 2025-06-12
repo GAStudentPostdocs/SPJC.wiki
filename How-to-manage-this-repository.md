@@ -12,7 +12,7 @@ The manager can got to [Actions and select "Send emails" workflow](https://githu
 
 ## Required secrets to run "Send emails" workflow
 
-"Send emails" workflow requires following secrets to work:
+"Send emails" workflow requires following [secrets](https://github.com/GAStudentPostdocs/SPJC/settings/secrets/actions) to work:
 
 - `GSHEET_ID`: Spreadsheet ID of the SPJC roster. This is the string between `/d/` and `/edit?` in the url of the spreadsheet. This will not change unless you change the spreadsheet for some reason.
 - `GSHEET_CLIENT_EMAIL`: The email of the service account that has permission to access the Google Spreadsheet. Again this will not change unless you change the spreadsheet itself. See below on how to setup.
