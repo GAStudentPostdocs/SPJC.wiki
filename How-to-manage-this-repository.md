@@ -92,8 +92,30 @@ If the manager of this repository changes, complete the following:
 
 ### 1. Grant Access to SPJC Mailer Account
 
-Securely hand over the Gmail login credentials. **Never share credentials publicly.**
+To hand off access to the SPJC mailer account to a new manager, follow these steps carefully.
 
+#### 🔑 Step 1: Share Login Credentials Securely
+
+- Provide the new manager with the **SPJC mailer Gmail address and password**.
+- **Do not** share these credentials publicly or over insecure channels.
+
+#### 📫 Step 2: Update the Recovery Email
+
+To ensure the new manager can recover the account if needed, update the recovery email:
+
+1. Log in to the SPJC mailer Google account at [https://myaccount.google.com](https://myaccount.google.com).
+2. In the left sidebar, click **Security**.
+3. Scroll to the **"Ways we can verify it's you"** section.
+4. Click on **Recovery email**.
+5. Re-enter the account password if prompted.
+6. Enter the **new manager's email address** as the recovery email.
+7. Click **Save**.
+
+#### ✅ **Best Practices:**
+
+- Use a personal institutional email (not a shared one) as the recovery email.
+- Let the new manager confirm they’ve received a **verification email** from Google and accepted it.
+- Optionally, update the **recovery phone number** in the same section, or remove it if it's outdated.
 ---
 
 ### 2. Grant Admin Access on GitHub
