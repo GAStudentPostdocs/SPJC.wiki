@@ -116,7 +116,6 @@ To ensure the new manager can recover the account if needed, update the recovery
 - Use a personal institutional email (not a shared one) as the recovery email.
 - Let the new manager confirm they’ve received a **verification email** from Google and accepted it.
 - Optionally, update the **recovery phone number** in the same section, or remove it if it's outdated.
----
 
 ### 2. Grant Admin Access on GitHub
 
@@ -126,13 +125,9 @@ To ensure the new manager can recover the account if needed, update the recovery
 4. Set their role to **Admin**.
 5. Click **"Send invitation"**.
 
----
-
 ### 3. Update the Wiki Contact Info
 
 Edit the [wiki home page](https://github.com/GAStudentPostdocs/SPJC/wiki#to-get-added) to update the manager's email address so people know whom to contact to get added to the list.
-
----
 
 ### 4. Share This Documentation
 
