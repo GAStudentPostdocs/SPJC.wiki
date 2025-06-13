@@ -1,4 +1,4 @@
-# Student-Postdoc Journal Club
+# 📚🧠🤓 Student-Postdoc Journal Club
 
 _Starting January 7, 2025, we'll meet every Tuesday from 2–3 PM at AIL 13-530 to discuss a journal paper or conference proceeding._
 
