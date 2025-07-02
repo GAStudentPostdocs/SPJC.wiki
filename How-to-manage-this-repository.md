@@ -55,6 +55,7 @@ This workflow requires the following [GitHub Actions secrets](https://github.com
 | `GSHEET_PRIVATE_KEY` | Private key of the service account. |
 | `MAIL_USERNAME`      | Gmail address used to send SPJC emails. |
 | `MAIL_PASSWORD`      | App-specific password for the Gmail account. [Instructions to generate it](https://support.google.com/accounts/answer/185833?sjid=8466789168369473379-NC&authuser=1). |
+| `ZOOM_DETAILS`      | Physical location and zoom link for the journal club. |
 
 > 🔐 These secrets rarely need to be updated unless you change the spreadsheet or mail account.
 
@@ -84,6 +85,7 @@ This workflow requires the following [GitHub Actions secrets](https://github.com
    - `GSHEET_ID`
    - `MAIL_USERNAME`
    - `MAIL_PASSWORD`
+   - `ZOOM_DETAILS`
 
 ---
 ## 🔄 Transferring Management
