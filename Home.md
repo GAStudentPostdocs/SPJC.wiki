@@ -64,7 +64,7 @@ Access is restricted. If you don’t have access, click **“Request access”**
 
 ### 🧑‍🤝‍🧑 To Get Added
 
-- Email [guptaa@fusion.gat.com](mailto:guptaa@fusion.gat.com) to be added to the roster.
+- Email Sophie([gornosd@ornl.gov](mailto:gornosd@ornl.gov)) and KyuBeen([kwonk@fusion.gat.com](mailto:kwonk@fusion.gat.com)) to be added to the roster.
 - You’ll receive weekly emails with the paper and reminders for your presentation turn.
 - Alternatively, add your name and email to the “List” worksheet in the [spreadsheet](https://docs.google.com/spreadsheets/d/1KmEEiQ46yR6HhX2gQpJYaLoALkdxo9E-Cwxh4bhMjaA/edit?usp=sharing).  
   Be sure to increment the **order column** when adding your entry.
