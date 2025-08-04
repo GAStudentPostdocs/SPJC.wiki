@@ -106,7 +106,12 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date       | Moderator | Paper Title                                                                 | Publisher Link                                                                                      | Extra Notes/Remarks                                            |
 |------------|-----------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
+| 08/05/2025 | William DeShazer | Acceleration of plasma toroidal rotation driven by non-axisymmetric magnetic perturbation fields in the EAST tokamak | [PoP](https://doi.org/10.1063/5.0187319) |  |
 | 07/29/2025 | KyuBeen Kwon | Scrape-off layer and divertor physics: Chapter 5 of the special issue: on the path to tokamak burning plasma operation | [NF](https://doi.org/10.1088/1741-4326/adaf42) | 3.1-3.5 |
+| 07/22/2025 | KyuBeen Kwon | Existence of a detachment cliff at ASDEX Upgrade | [PPCF](https://doi.org/10.1088/1361-6587/ad481d) |  |
+| 07/15/2025 | Break | - | - | DIII-D Summer School |
+| 07/08/2025 | Break | - | - | Vacation / Experiment |
+| 07/01/2025 | Sidney Williams | Heuristic drift-based model of the power scrape-off width in low-gas-puff H-mode tokamaks | [NF](https://doi.org/10.1088/0029-5515/52/1/013009) |  |
 | 01/16/2024 | Shira     | Magnetic control of tokamak plasmas through deep reinforcement learning      | [Nature](https://www.nature.com/articles/s41586-021-04301-9)                                        |                                                                 |
 | 01/23/2024 | Quinn     | Quiescent Double Barrier Regime in the DIII-D Tokamak                        | [PRL](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.86.4544)                                 |                                                                  |
 | 01/30/2024 | Anchal    | SNR improvement in Thomson scattering using a multi-pass optical cavity      | [RSI](https://doi.org/10.1063/1.4891707)                                                             | [Companion Paper](https://doi.org/10.1063/1.4878260)            |
