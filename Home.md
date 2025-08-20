@@ -106,6 +106,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|-----------|------------------------------------------------------------------------------|--------|-------------------------------------|
+| 08/19/2025 | Samuel Stewart | Physics and performance of the I-mode regime over an expanded operating space on Alcator C-Mod | A.E. Hubbard (2017) [NF](https://doi.org/10.1088/1741-4326/aa8570) |  |
 | 08/12/2025 | Ruifeng Xie | Generation and suppression of runaway electrons in MST tokamak plasmas | S. Munaretto (2020) [NF](https://doi.org/10.1088/1741-4326/ab73c0) |  |
 | 08/05/2025 | William DeShazer | Acceleration of plasma toroidal rotation driven by non-axisymmetric magnetic perturbation fields in the EAST tokamak | H. Sheng (2024) [PoP](https://doi.org/10.1063/5.0187319) |  |
 | 07/29/2025 | KyuBeen Kwon | Scrape-off layer and divertor physics: Chapter 5 of the special issue: on the path to tokamak burning plasma operation | K. Krieger (2025) [NF](https://doi.org/10.1088/1741-4326/adaf42) | 3.1-3.5 |
