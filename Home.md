@@ -106,6 +106,8 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|-----------|------------------------------------------------------------------------------|--------|-------------------------------------|
+| 09/02/2025 | Maximillian Major | Short-Scale Turbulent Fluctuations Driven by the Electron-Temperature Gradient in the National Spherical Torus Experiment | E. Mazzucato (2008) [PRL](https://doi.org/10.1103/PhysRevLett.101.075001) |  |
+| 08/26/2025 | Break | - | - |  |
 | 08/19/2025 | Samuel Stewart | Physics and performance of the I-mode regime over an expanded operating space on Alcator C-Mod | A.E. Hubbard (2017) [NF](https://doi.org/10.1088/1741-4326/aa8570) | 1-3 |
 | 08/12/2025 | Ruifeng Xie | Generation and suppression of runaway electrons in MST tokamak plasmas | S. Munaretto (2020) [NF](https://doi.org/10.1088/1741-4326/ab73c0) |  |
 | 08/05/2025 | William DeShazer | Acceleration of plasma toroidal rotation driven by non-axisymmetric magnetic perturbation fields in the EAST tokamak | H. Sheng (2024) [PoP](https://doi.org/10.1063/5.0187319) |  |
