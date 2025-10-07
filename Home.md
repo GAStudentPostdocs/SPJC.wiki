@@ -105,19 +105,23 @@ This will automatically adjust future turn calculations with the proper phase la
 This section tracks our past discussions. It’s currently incomplete—we’d love a machine-learning-based solution to auto-update it. Doing this manually every week is hard.
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
-|------------|-----------|------------------------------------------------------------------------------|--------|-------------------------------------|
+|------------|------------|-----------------------------------------------------------------------|------------|------------|
+| 10/28/2025 | Satyajit Chowdhury | TBD |  |  |
+| 10/21/2025 | Nandini Yadav | TBD |  |  |
+| 10/14/2025 | Break | - | - |  |
+| 10/07/2025 | KyuBeen Kwon | Simulations of divertor designs that spatially separate power and particle exhaust using mid-leg divertor particle pumping  | J.H. Yu (2024) [NME](https://doi.org/10.1016/j.nme.2024.101826) | [Webinar: Stage 2 Divertor](https://fusionga.sharepoint.com/sites/DIII-DHub/SitePages/Webinar--Stage-2-Divertor.aspx) |
 | 09/30/2025 | Raul Gerru | Physics of the electric field in the scrape-off layer in ASDEX Upgrade L-mode discharges and comparison to experiments  | D. Brida (2022) [NME](https://doi.org/10.1016/j.nme.2022.101262) |  |
 | 09/23/2025 | Sophie Gorno | Time-dependent SOLPS-ITER simulations of the tokamak plasma boundary for model predictive control using SINDy | J.D. Lore (2023) [NF](https://doi.org/10.1088/1741-4326/acbe0e) |  |
 | 09/16/2025 | Quinn T. Pratt | Penetration of lower hybrid current drive waves in tokamaks | W. Horton (2013) [PoP](https://doi.org/10.1063/1.4831981) |  |
 | 09/09/2025 | Seungsup Lee | X-Point Target Radiator Regime in Tokamak Divertor Plasmas | K. Lee (2025) [PRL](https://doi.org/10.1103/PhysRevLett.134.185102) |  |
 | 09/02/2025 | Maximillian Major | Short-Scale Turbulent Fluctuations Driven by the Electron-Temperature Gradient in the National Spherical Torus Experiment | E. Mazzucato (2008) [PRL](https://doi.org/10.1103/PhysRevLett.101.075001) |  |
 | 08/26/2025 | Break | - | - |  |
-| 08/19/2025 | Samuel Stewart | Physics and performance of the I-mode regime over an expanded operating space on Alcator C-Mod | A.E. Hubbard (2017) [NF](https://doi.org/10.1088/1741-4326/aa8570) | 1-3 |
+| 08/19/2025 | Samuel Stewart | Physics and performance of the I-mode regime over an expanded operating space on Alcator C-Mod | A.E. Hubbard (2017) [NF](https://doi.org/10.1088/1741-4326/aa8570) | Section 1-3 |
 | 08/12/2025 | Ruifeng Xie | Generation and suppression of runaway electrons in MST tokamak plasmas | S. Munaretto (2020) [NF](https://doi.org/10.1088/1741-4326/ab73c0) |  |
 | 08/05/2025 | William DeShazer | Acceleration of plasma toroidal rotation driven by non-axisymmetric magnetic perturbation fields in the EAST tokamak | H. Sheng (2024) [PoP](https://doi.org/10.1063/5.0187319) |  |
-| 07/29/2025 | KyuBeen Kwon | Scrape-off layer and divertor physics: Chapter 5 of the special issue: on the path to tokamak burning plasma operation | K. Krieger (2025) [NF](https://doi.org/10.1088/1741-4326/adaf42) | 3.1-3.5 |
+| 07/29/2025 | KyuBeen Kwon | Scrape-off layer and divertor physics: Chapter 5 of the special issue: on the path to tokamak burning plasma operation | K. Krieger (2025) [NF](https://doi.org/10.1088/1741-4326/adaf42) | Section 3.1-3.5 |
 | 07/22/2025 | KyuBeen Kwon | Existence of a detachment cliff at ASDEX Upgrade | L. Scotti (2024) [PPCF](https://doi.org/10.1088/1361-6587/ad481d) |  |
-| 07/15/2025 | Break | - | - | DIII-D Summer School |
+| 07/15/2025 | Break | - | - | [DIII-D Summer School](https://fusionga.sharepoint.com/sites/KnowledgeHub/SitePages/DIII-D-Summer-School.aspx) |
 | 07/08/2025 | Break | - | - | Vacation / Experiment |
 | 07/01/2025 | Sidney Williams | Heuristic drift-based model of the power scrape-off width in low-gas-puff H-mode tokamaks | R.J. Groldston (2011) [NF](https://doi.org/10.1088/0029-5515/52/1/013009) |  |
 | 01/16/2024 | Shira     | Magnetic control of tokamak plasmas through deep reinforcement learning      | [Nature](https://www.nature.com/articles/s41586-021-04301-9)                                        |                                                                 |
