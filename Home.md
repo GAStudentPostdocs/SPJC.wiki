@@ -107,7 +107,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
 | 10/28/2025 | Satyajit Chowdhury | TBD |  |  |
-| 10/21/2025 | Nandini Yadav | TBD |  |  |
+| 10/21/2025 | Sophie Gorno | Pellet triggering of edge localized modes in low collisionality pedestals at DIII-D | R.S. Wilcox (2022)[NF](https://doi.org/10.1088/1741-4326/ac3b8b) |  |
 | 10/14/2025 | Break | - | - |  |
 | 10/07/2025 | KyuBeen Kwon | Simulations of divertor designs that spatially separate power and particle exhaust using mid-leg divertor particle pumping  | J.H. Yu (2024) [NME](https://doi.org/10.1016/j.nme.2024.101826) | [Webinar: Stage 2 Divertor](https://fusionga.sharepoint.com/sites/DIII-DHub/SitePages/Webinar--Stage-2-Divertor.aspx) |
 | 09/30/2025 | Raul Gerru | Physics of the electric field in the scrape-off layer in ASDEX Upgrade L-mode discharges and comparison to experiments  | D. Brida (2022) [NME](https://doi.org/10.1016/j.nme.2022.101262) |  |
