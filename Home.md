@@ -113,7 +113,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 | 10/07/2025 | KyuBeen Kwon | Simulations of divertor designs that spatially separate power and particle exhaust using mid-leg divertor particle pumping  | J.H. Yu (2024) [NME](https://doi.org/10.1016/j.nme.2024.101826) | [Webinar: Stage 2 Divertor](https://fusionga.sharepoint.com/sites/DIII-DHub/SitePages/Webinar--Stage-2-Divertor.aspx) |
 | 09/30/2025 | Raul Gerru | Physics of the electric field in the scrape-off layer in ASDEX Upgrade L-mode discharges and comparison to experiments  | D. Brida (2022) [NME](https://doi.org/10.1016/j.nme.2022.101262) |  |
 | 09/23/2025 | Sophie Gorno | Time-dependent SOLPS-ITER simulations of the tokamak plasma boundary for model predictive control using SINDy | J.D. Lore (2023) [NF](https://doi.org/10.1088/1741-4326/acbe0e) |  |
-| 09/16/2025 | Quinn T. Pratt | Penetration of lower hybrid current drive waves in tokamaks | W. Horton (2013) [PoP](https://doi.org/10.1063/1.4831981) |  |
+| 09/16/2025 | Quinn T. Pratt | Penetration of lower hybrid current drive waves in tokamaks | W. Horton (2013) [PoP](https://doi.org/10.1063/1.4831981) | Section 1-3 |
 | 09/09/2025 | Seungsup Lee | X-Point Target Radiator Regime in Tokamak Divertor Plasmas | K. Lee (2025) [PRL](https://doi.org/10.1103/PhysRevLett.134.185102) |  |
 | 09/02/2025 | Maximillian Major | Short-Scale Turbulent Fluctuations Driven by the Electron-Temperature Gradient in the National Spherical Torus Experiment | E. Mazzucato (2008) [PRL](https://doi.org/10.1103/PhysRevLett.101.075001) |  |
 | 08/26/2025 | Break | - | - |  |
