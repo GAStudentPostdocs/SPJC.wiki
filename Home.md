@@ -106,9 +106,12 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 11/04/2025 | Brian Leard | TBD |  |  |
-| 10/28/2025 | Satyajit Chowdhury | Direct detection of lower hybrid wave using a reflectometer on Alcator C-Mod | S. Shiraiwa (2010)[RSI](https://doi.org/10.1063/1.3492370) |  |
-| 10/21/2025 | Sophie Gorno | Pellet triggering of edge localized modes in low collisionality pedestals at DIII-D | R.S. Wilcox (2022)[NF](https://doi.org/10.1088/1741-4326/ac3b8b) | Section 1,2,4 |
+| 11/25/2025 | Sidney Williams | - |  |  |
+| 11/18/2025 | Xijie Qin | - |  | APS week |
+| 11/11/2025 | Sophie Gorno | - |  |  |
+| 11/04/2025 | Brian Leard | Avoiding fusion plasma tearing instability with deep reinforcement learning | J. Seo (2024) [Nature]((https://doi.org/10.1038/s41586-024-07024-9) |  |
+| 10/28/2025 | Satyajit Chowdhury | Direct detection of lower hybrid wave using a reflectometer on Alcator C-Mod | S. Shiraiwa (2010) [RSI](https://doi.org/10.1063/1.3492370) |  |
+| 10/21/2025 | Sophie Gorno | Pellet triggering of edge localized modes in low collisionality pedestals at DIII-D | R.S. Wilcox (2022) [NF](https://doi.org/10.1088/1741-4326/ac3b8b) | Section 1,2,4 |
 | 10/14/2025 | Break | - | - |  |
 | 10/07/2025 | KyuBeen Kwon | Simulations of divertor designs that spatially separate power and particle exhaust using mid-leg divertor particle pumping  | J.H. Yu (2024) [NME](https://doi.org/10.1016/j.nme.2024.101826) | [Webinar: Stage 2 Divertor](https://fusionga.sharepoint.com/sites/DIII-DHub/SitePages/Webinar--Stage-2-Divertor.aspx) |
 | 09/30/2025 | Raul Gerru | Physics of the electric field in the scrape-off layer in ASDEX Upgrade L-mode discharges and comparison to experiments  | D. Brida (2022) [NME](https://doi.org/10.1016/j.nme.2022.101262) |  |
