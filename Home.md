@@ -106,9 +106,9 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 11/25/2025 | Sidney Williams | - |  |  |
-| 11/18/2025 | Xijie Qin | - |  | APS week |
-| 11/11/2025 | Sophie Gorno | - |  |  |
+| 11/25/2025 | Xijie Qin | - |  |  |
+| 11/18/2025 | Break | - | - | APS week |
+| 11/11/2025 | Sophie Gorno |  Stable Small Plasmas at the Density Limit in the W7-X Stellarator | A. Pandey (2025) [PRL](https://doi.org/10.1103/cfg9-v8hf) |  |
 | 11/04/2025 | Brian Leard | Avoiding fusion plasma tearing instability with deep reinforcement learning | J. Seo (2024) [Nature](https://doi.org/10.1038/s41586-024-07024-9) |  |
 | 10/28/2025 | Satyajit Chowdhury | Direct detection of lower hybrid wave using a reflectometer on Alcator C-Mod | S. Shiraiwa (2010) [RSI](https://doi.org/10.1063/1.3492370) |  |
 | 10/21/2025 | Sophie Gorno | Pellet triggering of edge localized modes in low collisionality pedestals at DIII-D | R.S. Wilcox (2022) [NF](https://doi.org/10.1088/1741-4326/ac3b8b) | Section 1,2,4 |
