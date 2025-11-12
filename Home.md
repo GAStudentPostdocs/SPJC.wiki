@@ -28,6 +28,13 @@ Here are some ground rules:
 - Comparing two papers or presenting competing results is allowed—just reduce the required reading or label one as the main paper.
 
 ---
+### List of papers on standby
+
+These papers were brought up during a past journal club meeting and were highlighted as being of mutual interest or significant importance. We will use these as a back-up in situations where the moderator is unable to attend.
+- Beidler et al. "Demonstration of reduced neoclassical energy transport in Wendelstein 7-X" Nature 2021
+https://www.nature.com/articles/s41586-021-03687-w
+
+---
 
 ### 🗣️ Discussion Etiquette
 
