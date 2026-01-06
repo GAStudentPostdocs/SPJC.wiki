@@ -113,7 +113,10 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 11/25/2025 | Xijie Qin | - |  |  |
+| 01/06/2026 | Xijie Qin | Influence of sheared poloidal rotation on edge turbulence | H. Bigiari (1990) [PFB](http://dx.doi.org/10.1063/1.859529)  |  |
+| 12/09/2025 | Sophie Gorno | Demonstration of reduced neoclassical energy transport in Wendelstein 7-X | C.D. Beidler (2021) [Nature](https://doi.org/10.1038/s41586-021-03687-w) |  |
+| 12/02/2025 | Sidney Williams | Influence of sheared poloidal rotation on edge turbulence | H. Biglari (1990) [PoP](http://dx.doi.org/10.1063/1.859529) |  |
+| 11/25/2025 | Break | - | - | - |
 | 11/18/2025 | Break | - | - | APS week |
 | 11/11/2025 | Sophie Gorno |  Stable Small Plasmas at the Density Limit in the W7-X Stellarator | A. Pandey (2025) [PRL](https://doi.org/10.1103/cfg9-v8hf) |  |
 | 11/04/2025 | Brian Leard | Avoiding fusion plasma tearing instability with deep reinforcement learning | J. Seo (2024) [Nature](https://doi.org/10.1038/s41586-024-07024-9) |  |
