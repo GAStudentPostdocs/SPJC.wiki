@@ -31,8 +31,8 @@ Here are some ground rules:
 ### List of papers on standby
 
 These papers were brought up during a past journal club meeting and were highlighted as being of mutual interest or significant importance. We will use these as a back-up in situations where the moderator is unable to attend.
-- Beidler et al. "Demonstration of reduced neoclassical energy transport in Wendelstein 7-X" Nature 2021
-https://www.nature.com/articles/s41586-021-03687-w
+- Snyder et al. "Development and validation of a predictive model for the pedestal height" Physics of plasmas 2009
+https://pubs.aip.org/aip/pop/article/16/5/056118/677838/Development-and-validation-of-a-predictive-model
 
 ---
 
