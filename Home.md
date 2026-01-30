@@ -33,6 +33,7 @@ Here are some ground rules:
 These papers were brought up during a past journal club meeting and were highlighted as being of mutual interest or significant importance. We will use these as a back-up in situations where the moderator is unable to attend.
 - Snyder et al. "Development and validation of a predictive model for the pedestal height" Physics of plasmas 2009
 https://pubs.aip.org/aip/pop/article/16/5/056118/677838/Development-and-validation-of-a-predictive-model
+- Halper et al. "Novel approach to general curvilinear coordinates for plasma fluid applications" Draft 2026, see tracker.
 
 ---
 
