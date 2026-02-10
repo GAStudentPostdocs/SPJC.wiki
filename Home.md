@@ -116,7 +116,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
 | 03/10/2026 | Mingyun Cao | TBD | - | - |
 | 02/24/2026 | Rachel Myers | TBD | - | - |
-| 02/10/2026 | Samuel Anderson | TBD | - | - |
+| 02/10/2026 | Sidney Williams | Cross-field blob transport in tokamak scrape-off-layer plasmas | D.A. D'lppolito (2002) [PoP](https://doi.org/10.1063/1.1426394) | - |
 | 01/27/2026 | Raul Gerru Miguelanez | The role of the density profile in the ASDEX-Upgrade pedestal structure | M. Dunne (2016) [NF](https://doi.org/10.1088/0741-3335/59/1/014017) | - |
 | 01/13/2026 | Quinn Pratt | Testing a prediction model for the H-mode density pedestal against JET-ILW pedestals | S. Saarelma (2023) [NF](https://doi.org/10.1088/1741-4326/acc084) | - |
 | 01/06/2026 | Xijie Qin | Self-Consistent Simulation of the Excitation of Compressional Alfvén Eigenmodes and Runaway Electron Diffusion in Tokamak Disruptions | C. Liu (2023) [PRL](https://doi.org/10.1103/PhysRevLett.131.085102)  |  |
