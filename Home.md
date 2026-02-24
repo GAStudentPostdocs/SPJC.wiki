@@ -34,6 +34,7 @@ These papers were brought up during a past journal club meeting and were highlig
 - Snyder et al. "Development and validation of a predictive model for the pedestal height" Physics of plasmas 2009
 https://pubs.aip.org/aip/pop/article/16/5/056118/677838/Development-and-validation-of-a-predictive-model
 - Halpern et al. "Novel approach to general curvilinear coordinates for plasma fluid applications" Draft 2026, see tracker.
+- Some CER paper about uncertainties and limitations
 
 ---
 
