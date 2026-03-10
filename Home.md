@@ -115,8 +115,8 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 03/24/2026 | Sean Lyons | TBD | - | - |
-| 03/10/2026 | Mingyun Cao | TBD | - | - |
+| 03/24/2026 | Mingyun Cao | TBD | - | - |
+| 03/10/2026 | Sean Lyons | Kinetic-ballooning-bifurcation in tokamak pedestals across shaping and aspect-ratio | J.F. Parisi (2024) [PoP](https://doi.org/10.1063/5.0190818) | - |
 | 02/24/2026 | Rachel Myers | Role of Zonal Flow Predator-Prey Oscillations in Triggering the Transition to H-Mode Confinement | L. Schmitz (2012) [PRL](https://doi.org/10.1103/PhysRevLett.108.155002) | - |
 | 02/10/2026 | Sidney Williams | Cross-field blob transport in tokamak scrape-off-layer plasmas | D.A. D'lppolito (2002) [PoP](https://doi.org/10.1063/1.1426394) | - |
 | 01/27/2026 | Raul Gerru Miguelanez | The role of the density profile in the ASDEX-Upgrade pedestal structure | M. Dunne (2016) [NF](https://doi.org/10.1088/0741-3335/59/1/014017) | - |
