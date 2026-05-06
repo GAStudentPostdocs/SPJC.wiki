@@ -115,6 +115,9 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
+| 05/05/2026 | Sidney Williams | A Perturbation Theory for Strong Plasma Turbulence | T.H. Dupree (1966) [PoF](https://10.1063/1.1761932) | - |
+| 04/21/2026 | Break | - | - | - |
+| 04/07/2026 | Jessica Eskew | Modulation of Core Turbulent Density Fluctuations by Large-Scale Neoclassical Tearing Mode Islands in the DIII-D Tokamak | L. Bardóczi (2016) [PRL](http://doi.org/10.1103/PhysRevLett.116.215001)  | - |
 | 03/24/2026 | Mingyun Cao | TBD | - | - |
 | 03/10/2026 | Sean Lyons | Kinetic-ballooning-bifurcation in tokamak pedestals across shaping and aspect-ratio | J.F. Parisi (2024) [PoP](https://doi.org/10.1063/5.0190818) | - |
 | 02/24/2026 | Rachel Myers | Role of Zonal Flow Predator-Prey Oscillations in Triggering the Transition to H-Mode Confinement | L. Schmitz (2012) [PRL](https://doi.org/10.1103/PhysRevLett.108.155002) | - |
