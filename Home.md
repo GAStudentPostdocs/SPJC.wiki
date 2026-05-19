@@ -115,7 +115,9 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 05/05/2026 | Sidney Williams | A Perturbation Theory for Strong Plasma Turbulence | T.H. Dupree (1966) [PoF](https://10.1063/1.1761932) | - |
+| 06/02/2026 | KyuBeen Kwon | TBD | - | - |
+| 05/19/2026 | Quinn T. Pratt | `Hidden' variables affecting the L-H transition | T Fukuda (1998) [PPCF](https://doi.org/10.1088/0741-3335/40/5/003) | - |
+| 05/05/2026 | Sidney Williams | A Perturbation Theory for Strong Plasma Turbulence | T.H. Dupree (1966) [PoF](https://doi.org/10.1063/1.1761932) | - |
 | 04/21/2026 | Break | - | - | - |
 | 04/07/2026 | Jessica Eskew | Modulation of Core Turbulent Density Fluctuations by Large-Scale Neoclassical Tearing Mode Islands in the DIII-D Tokamak | L. Bardóczi (2016) [PRL](http://doi.org/10.1103/PhysRevLett.116.215001)  | - |
 | 03/24/2026 | Mingyun Cao | TBD | - | - |
@@ -123,7 +125,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 | 02/24/2026 | Rachel Myers | Role of Zonal Flow Predator-Prey Oscillations in Triggering the Transition to H-Mode Confinement | L. Schmitz (2012) [PRL](https://doi.org/10.1103/PhysRevLett.108.155002) | - |
 | 02/10/2026 | Sidney Williams | Cross-field blob transport in tokamak scrape-off-layer plasmas | D.A. D'lppolito (2002) [PoP](https://doi.org/10.1063/1.1426394) | - |
 | 01/27/2026 | Raul Gerru Miguelanez | The role of the density profile in the ASDEX-Upgrade pedestal structure | M. Dunne (2016) [NF](https://doi.org/10.1088/0741-3335/59/1/014017) | - |
-| 01/13/2026 | Quinn Pratt | Testing a prediction model for the H-mode density pedestal against JET-ILW pedestals | S. Saarelma (2023) [NF](https://doi.org/10.1088/1741-4326/acc084) | - |
+| 01/13/2026 | Quinn T. Pratt | Testing a prediction model for the H-mode density pedestal against JET-ILW pedestals | S. Saarelma (2023) [NF](https://doi.org/10.1088/1741-4326/acc084) | - |
 | 01/06/2026 | Xijie Qin | Self-Consistent Simulation of the Excitation of Compressional Alfvén Eigenmodes and Runaway Electron Diffusion in Tokamak Disruptions | C. Liu (2023) [PRL](https://doi.org/10.1103/PhysRevLett.131.085102)  |  |
 | 12/09/2025 | Sophie Gorno | Demonstration of reduced neoclassical energy transport in Wendelstein 7-X | C.D. Beidler (2021) [Nature](https://doi.org/10.1038/s41586-021-03687-w) |  |
 | 12/02/2025 | Sidney Williams | Influence of sheared poloidal rotation on edge turbulence | H. Biglari (1990) [PoP](http://dx.doi.org/10.1063/1.859529) |  |
