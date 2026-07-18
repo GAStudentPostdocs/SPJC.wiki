@@ -115,7 +115,12 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 06/02/2026 | KyuBeen Kwon | TBD | - | - |
+| 08/11/2026 | KyuBeen Kwon | TBD | - | - |
+| 07/28/2026 | Break | - | - | [DIII-D Summer School](https://fusionga.sharepoint.com/sites/KnowledgeHub/SitePages/DIII-D-Summer-School.aspx) |
+| 07/14/2026 | Xijie Qin | Full-device turbulence simulations with core-edge coupling | A. Di Siena (2026) [NF](https://doi.org/10.1088/1741-4326/ae1a98) | - |
+| 06/30/2026 | Break | - | - | - |
+| 06/16/2026 | Sidney Williams | Effect of resonant magnetic perturbation on edge–core turbulence spreading in a tokamak plasma | G. Ren (2024) [NF](https://doi.org/10.1088/10.1088/1741-4326/ad2ca9) | - |
+| 06/02/2026 | Sophie Gorno | Temporal evolution of H-mode pedestal in DIII-D | R.J. Groebner (2009) [NF](https://doi.org/10.1088/0029-5515/49/4/045013) | - |
 | 05/19/2026 | Quinn T. Pratt | `Hidden' variables affecting the L-H transition | T Fukuda (1998) [PPCF](https://doi.org/10.1088/0741-3335/40/5/003) | - |
 | 05/05/2026 | Sidney Williams | A Perturbation Theory for Strong Plasma Turbulence | T.H. Dupree (1966) [PoF](https://doi.org/10.1063/1.1761932) | - |
 | 04/21/2026 | Break | - | - | - |
