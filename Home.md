@@ -115,7 +115,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 08/11/2026 | KyuBeen Kwon | TBD | - | - |
+| 08/11/2026 | KyuBeen Kwon | Scrape-off layer and divertor physics: Chapter 5 of the special issue: on the path to tokamak burning plasma operation | K. Krieger (2025) [NF](https://doi.org/10.1088/1741-4326/adaf42) | Section 3.7-3.10 |
 | 07/28/2026 | Break | - | - | [DIII-D Summer School](https://fusionga.sharepoint.com/sites/KnowledgeHub/SitePages/DIII-D-Summer-School.aspx) |
 | 07/14/2026 | Xijie Qin | Full-device turbulence simulations with core-edge coupling | A. Di Siena (2026) [NF](https://doi.org/10.1088/1741-4326/ae1a98) | - |
 | 06/30/2026 | Break | - | - | - |
