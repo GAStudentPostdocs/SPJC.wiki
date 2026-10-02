@@ -115,6 +115,10 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
+| 11/03/2025 | Break | - | - | APS week |
+| 10/20/2026 | TBD | - | - | - |
+| 10/06/2026 | Samuel Andersen | TBD | - | - |
+| 09/22/2026 | Rachel Myers | A method for determining poloidal rotation from poloidal asymmetry in toroidal rotation | C. Chrystal (2014) [RSI](https://doi.org/10.1063/1.4891601) | - |
 | 09/08/2026 | Justin Burzachiello | The fast camera (Fastcam) imaging diagnostic systems on the DIII-D tokamak | C. Marini (2023) [RSI](https://doi.org/10.1063/5.0149484) | - |
 | 08/25/2026 | Break | - | - | - |
 | 08/11/2026 | KyuBeen Kwon | Scrape-off layer and divertor physics: Chapter 5 of the special issue: on the path to tokamak burning plasma operation | K. Krieger (2025) [NF](https://doi.org/10.1088/1741-4326/adaf42) | Section 3.7-3.10 |
