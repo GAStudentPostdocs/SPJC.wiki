@@ -115,7 +115,7 @@ This section tracks our past discussions. It’s currently incomplete—we’d l
 
 | Date | Moderator | Paper Title | Publisher Link | Extra Notes / Remarks |
 |------------|------------|-----------------------------------------------------------------------|------------|------------|
-| 11/17/2025 | - | - | - | - |
+| 11/17/2025 | Mingyun Cao | - | - | - |
 | 11/03/2025 | Break | - | - | APS week |
 | 10/20/2026 | Break | - | - | - |
 | 10/06/2026 | Samuel Andersen | - | - | - |
